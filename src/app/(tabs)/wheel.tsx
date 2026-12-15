@@ -85,7 +85,7 @@ export default function Wheel() {
       {result ? (
         <Stack gap={2}>
           <Muted center>THE WHEEL HAS SPOKEN</Muted>
-          <Text testID="wheel-result" style={{ fontFamily: font.display, fontSize: 30, color: c.primary, textAlign: 'center' }}>{result}</Text>
+          <Text testID="wheel-result" style={{ fontFamily: font.display, fontSize: 30, color: c.link, textAlign: 'center' }}>{result}</Text>
         </Stack>
       ) : null}
       <Button title={spinning ? 'Spinning…' : 'Spin!'} onPress={go} disabled={!!err || spinning} testID="wheel-spin" />
