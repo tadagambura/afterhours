@@ -23,7 +23,7 @@ Swipeable question decks for first dates, couples, long-distance relationships, 
 
 ## Not in MVP
 
-- Paid packs: date night, long distance, 18+ behind an age gate
+- Paid packs: date night, long distance (no explicit content: store policy)
 - All-access subscription with a new pack each month
 - Seasonal packs
 

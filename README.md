@@ -31,7 +31,7 @@ Couples, long-distance partners, friend groups, people who dislike small talk.
 
 ## Later
 
-- Paid packs: date night, long distance, 18+ behind an age gate
+- Paid packs: date night, long distance
 - All-access subscription with a new pack each month
 - Seasonal packs
 
@@ -41,7 +41,7 @@ Couples, long-distance partners, friend groups, people who dislike small talk.
 |---|---|
 | Free | Starter decks, with ads |
 | Paid packs | £1.99–£4.99 each |
-| Premium | £34.99/year (shown first) or £3.49/month: every deck plus a new pack monthly, every Arcade game in the app |
+| Premium | £34.99/year (shown first) or £3.49/month: every deck, every Arcade game in the app |
 | Arcade games | £0.99 each, kept forever, or every game in the app with Premium |
 | KC All Access | £25 once (every Arcade game in every KC app, kept forever) plus £7.99/month or £79.99/year (Premium in every KC app). Needs a free KC account. |
 

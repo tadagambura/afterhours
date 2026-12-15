@@ -3,8 +3,8 @@ import { canOpen, cardOfTheDay, playersError, quizScore, shuffle, verdict, wheel
 
 const c = content as Content;
 
-test('content pack shape: 11 decks of 40 and 2 quizzes of 8×4', () => {
-  expect(c.decks).toHaveLength(11);
+test('content pack shape: 9 decks of 40 and 2 quizzes of 8×4', () => {
+  expect(c.decks).toHaveLength(9);
   for (const d of c.decks) {
     expect(d.cards).toHaveLength(40);
     expect(new Set(d.cards.map((x) => x.id)).size).toBe(40);
@@ -30,15 +30,12 @@ test('deck access: free is flirty, explicit needs Premium and a passed 18+ check
   expect(canOpen(paid, false, false)).toBe('premium');
   expect(canOpen(paid, true, false)).toBe('ok');
   expect(canOpen(flirty, false, false)).toBe('ok');
-  for (const id of ['after-dark', 'dare-night']) {
-    const x = c.decks.find((d) => d.id === id)!;
-    expect(x.spice).toBe(2);
-    expect(x.free).toBe(false);
-    expect(x.cards.length).toBeGreaterThanOrEqual(40);
-    expect(canOpen(x, false, true)).toBe('premium');
-    expect(canOpen(x, true, false)).toBe('age');
-    expect(canOpen(x, true, true)).toBe('ok');
-  }
+  // Store builds carry no explicit decks at all. The rule still holds if one is ever added.
+  expect(c.decks.every((d) => d.spice < 2)).toBe(true);
+  const explicit: Deck = { ...paid, id: 'x18', spice: 2 };
+  expect(canOpen(explicit, false, true)).toBe('premium');
+  expect(canOpen(explicit, true, false)).toBe('age');
+  expect(canOpen(explicit, true, true)).toBe('ok');
   expect(c.decks.filter((d) => d.free).every((d) => d.spice < 2)).toBe(true);
   const custom: Deck = { id: 'x', name: 'Ours', description: '', audience: 'couples', spice: 0, free: false, cards: [], custom: true };
   expect(canOpen(custom, false, false)).toBe('ok');
