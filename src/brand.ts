@@ -39,7 +39,7 @@ export const brand: Brand = {
     danger: '#FF8A80',
     focus: '#E9A6D6',
   },
-  premiumPerks: ['All 9 decks, including Deep Talk, Road Trip and Turn Up The Heat', 'A new pack every month', 'Unlimited custom decks', 'No ads, ever'],
+  premiumPerks: ['All 9 decks, including Deep Talk, Road Trip and Family Dinner', 'Unlimited custom decks', 'No ads, ever'],
   privacyUrl: 'https://kaoticchainz.com/privacy',
   termsUrl: 'https://kaoticchainz.com/terms',
   supportEmail: 'hello@kaoticchainz.com',

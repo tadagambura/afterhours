@@ -30,7 +30,7 @@ export default function Decks() {
   const open = (d: Deck) => {
     const r = canOpen(d, isPremium, adult.allowed);
     if (r === 'premium')
-      return setPaywall(d.spice === 2 ? `${d.name} is an 18+ Premium deck: explicit, text only, for consenting adults. Turn Up The Heat stays free and flirty.` : `${d.name} is a Premium deck. Premium unlocks every deck, plus a new pack each month.`);
+      return setPaywall(d.spice === 2 ? `${d.name} is an 18+ Premium deck: explicit, text only, for consenting adults. Turn Up The Heat stays free and flirty.` : `${d.name} is a Premium deck. Premium unlocks every deck.`);
     if (r === 'age') return setAgeFor(d);
     router.push(`/deck/${d.id}`);
   };
