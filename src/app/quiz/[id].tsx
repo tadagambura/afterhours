@@ -69,7 +69,7 @@ export default function QuizScreen() {
           <Field label="First player" value={a} onChangeText={setA} maxLength={20} testID="quiz-a" />
           <Field label="Second player" value={b} onChangeText={setB} maxLength={20} testID="quiz-b" />
           <Button title={`${a.trim() || 'First player'} goes first`} disabled={!a.trim() || !b.trim()} onPress={() => setPhase('a')} testID="quiz-start" />
-          <Muted>First names or nicknames are fine. Nothing leaves this phone.</Muted>
+          <Muted>First names or nicknames are fine. We never see your answers.</Muted>
         </Stack>
       ) : null}
 

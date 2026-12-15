@@ -48,7 +48,7 @@ export default function TicTacToe() {
             testID={`ttt-${i}`}
             style={{ width: 96, height: 96, borderRadius: radius, alignItems: 'center', justifyContent: 'center', backgroundColor: res.line?.includes(i) ? c.accent : c.surface, borderWidth: 2, borderColor: c.border }}
           >
-            <Text style={{ fontFamily: font.display, fontSize: 48, color: m === 'X' ? c.primary : c.text }}>{m ?? ''}</Text>
+            <Text style={{ fontFamily: font.display, fontSize: 48, color: m === 'X' ? c.link : c.text }}>{m ?? ''}</Text>
           </Pressable>
         ))}
       </View>
