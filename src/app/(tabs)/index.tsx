@@ -8,6 +8,7 @@ import { AgeCheckSheet, useAdultAccess } from '@/kit/AgeGate';
 import { PaywallSheet } from '@/kit/Paywall';
 import { usePremium } from '@/kit/premium';
 import { shareText } from '@/kit/share';
+import { spoken } from '@/kit/spoken';
 import { useTheme } from '@/kit/theme';
 import { Button, Card, H1, Label, Muted, ProgressBar, Row, Screen, Section, Sheet, Stack, Strong } from '@/kit/ui';
 import { canOpen, cardOfTheDay, type Deck } from '@/domain/play';
@@ -39,7 +40,7 @@ export default function Decks() {
     const locked = canOpen(d, isPremium, adult.allowed) === 'premium';
     const seen = (play.progress[d.id] ?? -1) + 1;
     return (
-      <Card onPress={() => open(d)} testID={`deck-${d.id}`} accessibilityLabel={`${d.name}${locked ? ', Premium' : ''}. ${d.description}`} style={{ flexBasis: '47%', flexGrow: 1 }}>
+      <Card onPress={() => open(d)} testID={`deck-${d.id}`} accessibilityLabel={spoken(d.name, d.description, locked && 'Premium')} style={{ flexBasis: '47%', flexGrow: 1 }}>
         <Row style={{ justifyContent: 'space-between' }}>
           <Text style={{ fontSize: 30 }}>{d.spice === 2 ? '🔞' : EMOJI[d.id] ?? '🃏'}</Text>
           {locked ? <Ionicons name="lock-closed" size={16} color={c.textMuted} /> : play.completed.includes(d.id) ? <Ionicons name="checkmark-circle" size={18} color={c.success} /> : null}
